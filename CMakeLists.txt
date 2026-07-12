@@ -25,6 +25,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Keyframe.msg"
   "msg/GraphKeyframes.msg"
   "msg/RoomKeyframe.msg"
+  "msg/AmbiguousRoom.msg"
+  "msg/AmbiguousRoomMatch.msg"
   "srv/SubgraphMatch.srv"
   "srv/ExportKeyframes.srv"
   DEPENDENCIES geometry_msgs sensor_msgs std_msgs
